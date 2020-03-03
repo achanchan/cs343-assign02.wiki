@@ -1,4 +1,5 @@
 Welcome to the cs343-assign02 wiki!
+
 Contributors: Amy Chan, Jannitta Yao, Julia Bowers
 
 `List the set of data structures that you use at each peer:`
