@@ -7,9 +7,9 @@ Each peer uses:
 * Vector
 
 `What is the type of the data structure?`
-* Hashtable<String, FileSharingInterface> neighbors
-* Hashtable<String, String> request_record 
-* Vector<String> filenames
+* Hashtable<String, FileSharingInterface> `neighbors`
+* Hashtable<String, String> `request_record`
+* Vector<String> `filenames`
 
 `What is its purpose?`
 * The `neighbors` Hashtable is used to reference the FileSharingInterface of all of the neighbors of a peer. For each peer, the keys are the IPs of the neighbors, and the values are the FileSharingInterfaces of the stub associated with the neighbor. 
