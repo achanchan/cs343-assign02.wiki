@@ -3,6 +3,7 @@ Welcome to the cs343-assign02 wiki!
 Contributors: Amy Chan, Jannitta Yao, Julia Bowers
 
 `List the set of data structures that you use at each peer:`
+
 Each peer uses: 
 * Hashtables
 * Vector
@@ -29,13 +30,17 @@ Worst case: The current node (A for example) sends a query looking for a file th
 Best case: The current node only has one neighbor and the neighboring node has the file that the current node is looking for, so the query would only have to travel a distance of one node before it got a query response.
 
 `How many Query messages would be sent in the worst case of this system?`
+
 6 Queries
 
 `How many Query messages would be sent in the best case of this system?`
+
 1 Query
 
 `How many QueryResponse messages would be sent in the worst case of this system?`
+
 6 QueryResponses.
 
 `How many QueryResponse messages would be sent in the best case of this system?`
+
 1 QueryResponse.
