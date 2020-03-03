@@ -39,8 +39,8 @@ Best case: The current node only has one neighbor and the neighboring node has t
 
 `How many QueryResponse messages would be sent in the worst case of this system?`
 
-6 QueryResponses.
+6 QueryResponses
 
 `How many QueryResponse messages would be sent in the best case of this system?`
 
-1 QueryResponse.
+1 QueryResponse
